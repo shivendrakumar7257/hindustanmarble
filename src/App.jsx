@@ -14,6 +14,7 @@ import {
   ShieldCheck
 } from 'lucide-react'
 import './App.css' // Keep default import, will be empty
+import logoImg from './assets/logo.png'
 
 // Category images removed
 
@@ -115,24 +116,7 @@ function App() {
         <header className="profile-header fade-in-up">
           <div className="logo-wrapper">
             <div className="logo-inner">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
-                <circle cx="200" cy="200" r="190" fill="#FFFFFF" />
-                <g transform="translate(0, -10)">
-                  <path d="M 200 85 L 290 145 L 275 145 L 200 95 L 125 145 L 110 145 Z" fill="#0A7A42" />
-                  <rect x="260" y="100" width="15" height="30" fill="#0A7A42" />
-                  
-                  {/* Slabs */}
-                  <path d="M 145 195 L 165 150 L 180 150 L 160 195 Z" fill="#D32F2F" />
-                  <path d="M 170 195 L 190 150 L 205 150 L 185 195 Z" fill="#EF6C00" />
-                  <path d="M 195 195 L 215 150 L 230 150 L 210 195 Z" fill="#2E7D32" />
-                  
-                  {/* Blue swoop */}
-                  <path d="M 120 205 Q 200 220 280 205 C 290 200 295 195 285 200 Q 200 215 115 200 C 105 195 110 200 120 205 Z" fill="#0D47A1" />
-                </g>
-                <text x="200" y="265" fontFamily="'Playfair Display', serif" fontWeight="900" fontSize="44" fill="#D35400" textAnchor="middle" letterSpacing="1">Hindustan</text>
-                <text x="200" y="300" fontFamily="'Montserrat', sans-serif" fontWeight="800" fontSize="19" fill="#1C2833" textAnchor="middle" letterSpacing="3.5">MARBLE HOUSE &amp; TILE</text>
-                <text x="200" y="330" fontFamily="'Montserrat', sans-serif" fontWeight="700" fontSize="14" fill="#E67E22" textAnchor="middle" letterSpacing="5">SINCE 2005</text>
-              </svg>
+              <img src={logoImg} alt="Hindustan Marble House Logo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
             </div>
           </div>
 
